@@ -17,3 +17,4 @@ You can follow me on [Twitter](https://twitter.com/ThodorisBais).
 
 ## Image Editors
 * [ResizeImage.net](http://resizeimage.net/)
+* [LobbyClip](https://www.lobbyclip.com/) - Jimmy Senior
