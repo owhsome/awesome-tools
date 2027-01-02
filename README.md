@@ -12,6 +12,9 @@ You can follow me on [Twitter](https://twitter.com/ThodorisBais).
 ## Generators
 * [Markdown Tables Generator](https://www.tablesgenerator.com/markdown_tables).
 
+## Calculators
+* [Eat the Earth utensil calculator](https://www.eattheearthguide.fyi/upgrades) - Jimmy Senior
+
 ## Browser Extensions
 * [Invite All Friends on Facebook](https://chrome.google.com/webstore/detail/invite-all-friends-on-fac/inmmhkeajgflmokoaaoadgkhhmibjbpj) - Mohammed N. El-Madhoun
 
